@@ -7,9 +7,16 @@ Follows [Keep a Changelog](https://keepachangelog.com) and [Semantic Versioning]
 
 ## [Unreleased]
 
+## [1.9.0] - 2026-12-14
+
 ### Changed
 
-- **Hooks can run as a Rust binary (not active yet).** `hooks/launch.sh` runs `bin/tonone-hook-<platform>` when one is installed and its `bin/STAMP` matches `plugin.json`, and falls back to the existing node hook otherwise. `hooks/hooks.json` now calls the launcher for all five hooks. No binary ships in this change, so behaviour is unchanged. The Rust port lives in the tonone repo (`rust/tonone-hook`) with parity tests against these scripts.
+- **Hooks can run as a Rust binary (not active yet).** `hooks/launch.sh` runs
+  `bin/tonone-hook-<platform>` when one is installed and its `bin/STAMP` matches
+  `plugin.json`, and falls back to the existing node hook otherwise.
+  `hooks/hooks.json` now calls the launcher for all five hooks. No binary ships
+  in this change, so behaviour is unchanged. The Rust port lives in the tonone
+  repo (`rust/tonone-hook`) with parity tests against these scripts.
 
 ## [1.8.0] - 2026-04-29
 
