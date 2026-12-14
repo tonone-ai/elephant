@@ -6,17 +6,17 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/elephant-changelog-guard.js\"",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/launch.sh\" elephant_changelog_guard",
             "timeout": 5
           },
           {
             "type": "command",
-            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/elephant-autorecord.js\"",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/launch.sh\" elephant_autorecord",
             "timeout": 5
           },
           {
             "type": "command",
-            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/elephant-version-guard.js\"",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/launch.sh\" elephant_version_guard",
             "timeout": 5
           }
         ]
@@ -27,7 +27,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/elephant-recall.js\"",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/launch.sh\" elephant_recall",
             "timeout": 5
           }
         ]
@@ -38,7 +38,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/elephant-engrave.js\"",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/launch.sh\" elephant_engrave",
             "timeout": 10
           }
         ]
