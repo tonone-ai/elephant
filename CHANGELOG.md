@@ -7,6 +7,14 @@ Follows [Keep a Changelog](https://keepachangelog.com) and [Semantic Versioning]
 
 ## [Unreleased]
 
+## [1.9.1] - 2026-12-15
+
+### Changed
+
+- **Hooks now run as a Rust binary.** `bin/` ships `tonone-hook` for darwin-arm64,
+  darwin-x64, linux-x64 and linux-arm64. `hooks/launch.sh` uses it when `bin/STAMP`
+  matches the plugin version and falls back to the node hook otherwise.
+
 ## [1.9.0] - 2026-12-14
 
 ### Changed

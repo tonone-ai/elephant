@@ -10,7 +10,7 @@ description:
   generate/update README.md from repo context. /elephant update — pull latest
   elephant from GitHub and install.
 allowed-tools: Read, Write, Edit, Bash, AskUserQuestion
-version: 1.9.0
+version: 1.9.1
 author: tonone-ai <hello@tonone.ai>
 license: MIT
 ---
