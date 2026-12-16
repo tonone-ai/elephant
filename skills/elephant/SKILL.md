@@ -870,6 +870,7 @@ present at bottom (add if missing, never duplicate).
 
 **Update mode (add elephant section)**: append to existing README.md:
 
+<!-- prettier-ignore -->
 ```markdown
 ---
 
