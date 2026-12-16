@@ -55,3 +55,17 @@ if [ ! -f "${GLOBAL}" ]; then
 fi
 
 echo "✓ autorecord smoke test passed"
+
+# engrave: a numeric transcript_path is a file descriptor to fs.readFileSync, and
+# fd 5 can be an open pipe that never ends. The hook must ignore it and exit.
+if command -v timeout >/dev/null 2>&1; then
+	ENGRAVE="${REPO_ROOT}/hooks/elephant-engrave.js"
+	if ! (
+		exec 5< <(sleep 30)
+		echo '{"transcript_path": 5}' | timeout 10 node "${ENGRAVE}" >/dev/null
+	); then
+		echo "::error::elephant-engrave hung or failed on a numeric transcript_path"
+		exit 1
+	fi
+	echo "✓ engrave ignores a numeric transcript_path"
+fi
