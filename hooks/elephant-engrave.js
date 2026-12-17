@@ -58,7 +58,8 @@ function main() {
 
     const transcriptPath = data.transcript_path;
     let transcript = "";
-    if (transcriptPath) {
+    // A number would be read as a file descriptor (and block on a pipe), so only strings.
+    if (typeof transcriptPath === "string" && transcriptPath) {
       try {
         transcript = fs.readFileSync(transcriptPath, "utf8");
       } catch {}
