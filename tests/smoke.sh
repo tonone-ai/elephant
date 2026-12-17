@@ -61,6 +61,7 @@ echo "✓ autorecord smoke test passed"
 if command -v timeout >/dev/null 2>&1; then
 	ENGRAVE="${REPO_ROOT}/hooks/elephant-engrave.js"
 	if ! (
+		# shellcheck disable=SC2312 # the sleep only keeps fd 5 an open pipe; its status is irrelevant
 		exec 5< <(sleep 30)
 		echo '{"transcript_path": 5}' | timeout 10 node "${ENGRAVE}" >/dev/null
 	); then
